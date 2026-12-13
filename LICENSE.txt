@@ -1,0 +1,8 @@
+CVA – Đồng hành cùng em · Điều khoản sử dụng
+© 2026 Nhóm tác giả CVA – Đồng hành cùng em. Bảo lưu mọi quyền.
+
+1. Được phép: tải về, cài đặt và dùng miễn phí cho gia đình, trường học.
+2. Không được phép: sửa đổi, dịch ngược, gỡ tên CVA, đổi tên hoặc phát hành lại phần mềm (kể cả miễn phí) khi chưa có đồng ý bằng văn bản của nhóm tác giả.
+3. Bản chính thức chỉ tải tại https://donghangcungem.online/tai và trang phát hành GitHub của nhóm. Mỗi bản có mã kiểm tệp SHA256 để đối chiếu.
+4. Dữ liệu dùng huấn luyện có phần trích từ bộ SMS lừa đảo tiếng Việt của Trần Nguyễn Thái Tuấn và cộng sự (giấy phép CC BY 4.0); phần đó thuộc nhóm tác giả bộ dữ liệu.
+5. Phần mềm cung cấp "nguyên trạng", không bảo đảm chặn hoặc nhận biết được mọi nội dung nguy hiểm.
